@@ -1,0 +1,553 @@
+<!DOCTYPE html><html lang="es" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Servicios Profesionales de Interpretación - Tu Mejor Versión Online</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            teal: {
+              500: '#3fa2b5',
+              600: '#328291',
+              700: '#26616c',
+              800: '#1a4148',
+              900: '#0d2024',
+            },
+            rose: {
+              400: '#fb7185',
+              500: '#f43f5e',
+            }
+          },
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-styles">
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: #333;
+    }
+    .bg-teal-gradient {
+      background: linear-gradient(135deg, #e0f2f1 0%, #ffffff 100%);
+    }
+    
+    /* Tab System CSS */
+    .tab-content {
+      display: none;
+    }
+    .tab-content.active {
+      display: block;
+    }
+    .tab-btn.active {
+      background-color: #3fa2b5;
+      color: white;
+      border-color: #3fa2b5;
+    }
+    
+    /* Accordion CSS */
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out;
+    }
+    .accordion-btn.active .accordion-icon {
+      transform: rotate(180deg);
+    }
+  </style>
+<script>
+    function openTab(evt, tabName) {
+      var i, tabcontent, tablinks;
+      tabcontent = document.getElementsByClassName("tab-content");
+      for (i = 0; i < tabcontent.length; i++) {
+        tabcontent[i].style.display = "none";
+        tabcontent[i].classList.remove("active");
+      }
+      tablinks = document.getElementsByClassName("tab-btn");
+      for (i = 0; i < tablinks.length; i++) {
+        tablinks[i].classList.remove("active");
+        tablinks[i].classList.add("bg-white", "text-gray-600");
+      }
+      document.getElementById(tabName).style.display = "block";
+      document.getElementById(tabName).classList.add("active");
+      evt.currentTarget.classList.add("active");
+      evt.currentTarget.classList.remove("bg-white", "text-gray-600");
+    }
+
+    function toggleAccordion(id) {
+      const content = document.getElementById(id);
+      const btn = content.previousElementSibling;
+      
+      if (content.style.maxHeight) {
+        content.style.maxHeight = null;
+        btn.classList.remove('active');
+      } else {
+        content.style.maxHeight = content.scrollHeight + "px";
+        btn.classList.add('active');
+      }
+    }
+  </script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" data-snapdom="injected-import"></head>
+<body class="bg-[#fcf9f5]">
+<!-- BEGIN: Top Banner -->
+<div class="bg-teal-700 text-white text-center py-2 text-xs md:text-sm font-medium">
+    Atención Inmediata para Urgencias Médicas y Legales · Consultá ahora
+  </div><nav class="bg-white border-b border-gray-100 sticky top-0 z-50 shadow-sm"><div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center max-w-6xl"><div class="flex flex-wrap justify-center gap-6 text-sm font-medium text-gray-600"><a class="hover:text-teal-600" href="#">Nosotros</a><a class="hover:text-teal-600" href="#">Programas</a><a class="hover:text-teal-600" href="#">Terapias ▾</a><a class="hover:text-teal-600" href="#">Traducciones</a><a class="hover:text-teal-600 font-bold text-teal-600" href="#">Interpretación</a><a class="hover:text-teal-600" href="#">Contacto</a><a class="hover:text-teal-600" href="#">EN</a></div><div class="mt-4 md:mt-0"><button class="bg-teal-500 hover:bg-teal-600 text-white px-6 py-2 rounded-lg text-sm font-bold transition-colors shadow-sm">Solicitar un Intérprete</button></div></div></nav>
+<!-- END: Top Banner -->
+<!-- BEGIN: Header -->
+
+<!-- END: Header -->
+<!-- BEGIN: Hero Section -->
+<section class="bg-[#f6f3ef] py-12 md:py-20">
+<div class="container mx-auto px-4 max-w-6xl">
+<div class="grid md:grid-cols-2 gap-8 items-center">
+<!-- Hero Content -->
+<div>
+<span class="inline-block bg-teal-500 text-white text-xs font-bold px-3 py-1 rounded-full mb-4 uppercase tracking-wider">Servicios de Interpretación</span>
+<h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4 leading-tight">
+            Rompemos las barreras del idioma en tiempo real: <span class="text-teal-600">Servicios Profesionales de Interpretación.</span>
+</h1>
+<p class="text-gray-600 mb-8 text-lg">
+            Conectamos mundos a través de la palabra hablada. Ofrecemos interpretación telefónica, por video y en persona con más de 100 idiomas disponibles, asegurando comunicación clara, precisa y culturalmente sensible en los momentos que más importan.
+          </p>
+<div class="space-y-4">
+<button class="bg-teal-500 hover:bg-teal-600 text-white px-8 py-3 rounded-lg text-lg font-medium transition-colors shadow-md">
+              Solicitar un Intérprete Ahora
+            </button>
+<p class="text-xs text-teal-600">¿Necesitas un intérprete de forma urgente? <a class="underline hover:text-teal-800" href="#">Contáctanos vía WhatsApp para atención inmediata.</a></p>
+</div>
+</div>
+<!-- Hero Image -->
+<div class="relative">
+<img alt="Mujer trabajando en laptop con auriculares" class="rounded-2xl shadow-xl w-full max-w-md mx-auto object-cover h-[500px]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkylzIcHQW1Dw6i8BXwmDi51WX52TCERttrnkQNjVIsys1DuohVE5BDHAZBkiv4VJ_xcOz__iMQqvXwAslBxyy-x__zIEyDV3dw0vuHR1IBi45IzfM_OQvo5NAgXS0FqqXzinZtXeVZm5CR5YKids804jDfz8Ds5g5Hst-xiqprQD6MP1WIBYS-kwQ4KU61cUBwKSsdmVxDXI0amubWUcEdhFfL1MltrPw-9kdx1n-rkCwIGoV5d4GlWn86g1Fz7o65Rn6tSULtE8K">
+<!-- Trust Badge -->
+<div class="absolute bottom-6 -right-4 md:-right-8 bg-white p-3 rounded-xl shadow-lg flex items-center space-x-2 border border-gray-100">
+<div class="text-teal-500 text-xl">🌐</div>
+<div>
+<p class="text-sm font-bold text-gray-800 leading-none">+100 Idiomas</p>
+<p class="text-xs text-gray-500">Disponibles 24/7</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Hero Section -->
+<!-- BEGIN: New Section - El Impacto Invisible -->
+<section class="py-16 bg-white">
+<div class="container mx-auto px-4 max-w-5xl">
+<div class="text-center mb-12">
+<h2 class="text-3xl font-bold text-gray-900 mb-4">El Impacto Invisible: <span class="text-teal-500">El Estrés de la Incomprensión</span></h2>
+<p class="text-gray-600 max-w-3xl mx-auto text-lg">La barrera del idioma no es solo un obstáculo técnico; es una carga emocional profunda.</p>
+</div>
+<div class="grid md:grid-cols-2 gap-10 items-center">
+<div>
+<p class="text-gray-600 mb-6 leading-relaxed">
+            Cuando una persona no puede comunicarse en su lengua materna durante una situación crítica —ya sea en una sala de emergencias, frente a un juez o al firmar un contrato vital— experimenta altos niveles de estrés, ansiedad y vulnerabilidad. La incapacidad de entender y ser entendido puede llevar a diagnósticos erróneos, decisiones legales perjudiciales o malentendidos irreparables, exacerbando traumas y generando una profunda sensación de aislamiento.
+          </p>
+<div class="bg-teal-50 border-l-4 border-teal-500 p-6 rounded-r-xl">
+<h3 class="font-bold text-teal-800 mb-2">Cómo lo abordamos en TMVO</h3>
+<p class="text-sm text-gray-700">
+              Integrando nuestra perspectiva de salud mental, nuestros intérpretes están entrenados no solo en precisión lingüística, sino en sensibilidad empática. Actúan como puentes humanos que reducen la ansiedad del momento, permitiendo que todas las partes interactúen con confianza, dignidad y tranquilidad emocional.
+            </p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-[#f6f3ef] p-6 rounded-xl text-center">
+<div class="text-4xl mb-3">😰</div>
+<p class="text-sm font-bold text-gray-800">Reduce la Ansiedad</p>
+</div>
+<div class="bg-[#f6f3ef] p-6 rounded-xl text-center">
+<div class="text-4xl mb-3">🤝</div>
+<p class="text-sm font-bold text-gray-800">Genera Confianza</p>
+</div>
+<div class="bg-[#f6f3ef] p-6 rounded-xl text-center">
+<div class="text-4xl mb-3">⚖️</div>
+<p class="text-sm font-bold text-gray-800">Asegura Precisión</p>
+</div>
+<div class="bg-[#f6f3ef] p-6 rounded-xl text-center">
+<div class="text-4xl mb-3">❤️</div>
+<p class="text-sm font-bold text-gray-800">Aporta Dignidad</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: New Section -->
+<!-- BEGIN: Value Proposition -->
+<section class="py-16 bg-teal-800 text-white text-center">
+<div class="container mx-auto px-4 max-w-4xl">
+<h2 class="text-3xl font-bold mb-6">Nuestra Propuesta de Valor</h2>
+<p class="text-lg text-teal-50 leading-relaxed">
+        En Tu Mejor Versión Online entendemos que una palabra mal interpretada puede cambiar un diagnóstico, un veredicto o el curso de un negocio. Nuestro servicio de interpretación va más allá de la mera traducción de palabras; capturamos el tono, el contexto y la intención, asegurando que el mensaje original llegue intacto, con total confidencialidad y empatía.
+      </p>
+</div>
+</section>
+<!-- END: Value Proposition -->
+<!-- BEGIN: Modalidades Section (Tabs) -->
+<section class="py-16 bg-[#fcf9f5]">
+<div class="container mx-auto px-4 max-w-5xl">
+<div class="text-center mb-10">
+<h2 class="text-3xl font-bold text-gray-900 mb-4">Modalidades del Servicio y <span class="text-teal-500">Tarifas</span></h2>
+<p class="text-gray-500">Soluciones flexibles adaptadas a cada necesidad y presupuesto.</p>
+</div>
+<!-- Tabs Navigation -->
+<div class="flex flex-wrap justify-center mb-8 gap-2">
+<button class="tab-btn px-6 py-3 rounded-lg font-bold text-sm transition-colors border-2 border-teal-500 active" onclick="openTab(event, 'tab-opi')">Telefónica (OPI)</button>
+<button class="tab-btn hover:bg-gray-50 border-2 border-gray-200 px-6 py-3 rounded-lg font-bold text-sm transition-colors bg-white text-gray-600" onclick="openTab(event, 'tab-vri')">Por Video (VRI)</button>
+<button class="tab-btn hover:bg-gray-50 border-2 border-gray-200 px-6 py-3 rounded-lg font-bold text-sm transition-colors bg-white text-gray-600" onclick="openTab(event, 'tab-onsite')">En Persona (On-Site)</button>
+</div>
+<!-- Tab Content: Telefónica -->
+<div class="tab-content active" id="tab-opi" style="display: block;">
+<div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
+<div class="grid md:grid-cols-2 gap-8 items-center mb-8">
+<div>
+<h3 class="text-2xl font-bold text-gray-900 mb-3 flex items-center"><span class="text-teal-500 mr-2">📞</span> Interpretación Telefónica (OPI)</h3>
+<p class="text-gray-600 mb-4">Conexión inmediata con un intérprete a través de una llamada telefónica. Ideal para consultas rápidas, atención al cliente o emergencias donde el soporte visual no es indispensable.</p>
+<div class="bg-teal-50 p-4 rounded-lg mb-4">
+<p class="text-sm text-teal-800 font-medium"><span class="font-bold">Beneficio Emocional:</span> Discreción absoluta y rapidez que alivia la ansiedad inmediata de no poder comunicarse.</p>
+</div>
+</div>
+<div class="bg-[#f6f3ef] rounded-xl p-6">
+<h4 class="font-bold text-gray-800 mb-4 border-b border-gray-200 pb-2">Tarifas por Minuto</h4>
+<div class="space-y-3">
+<div class="flex justify-between items-center">
+<span class="text-gray-600">Español</span>
+<span class="font-bold text-xl text-teal-600">$1.10 <span class="text-xs text-gray-500 font-normal">/min</span></span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-gray-600">Otros Idiomas</span>
+<span class="font-bold text-xl text-teal-600">$1.35 <span class="text-xs text-gray-500 font-normal">/min</span></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Tab Content: Video -->
+<div class="tab-content" id="tab-vri" style="display: none;">
+<div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
+<div class="grid md:grid-cols-2 gap-8 items-center mb-8">
+<div>
+<h3 class="text-2xl font-bold text-gray-900 mb-3 flex items-center"><span class="text-teal-500 mr-2">💻</span> Interpretación por Video (VRI)</h3>
+<p class="text-gray-600 mb-4">La conexión visual permite al intérprete leer el lenguaje corporal y las expresiones faciales, facilitando una comunicación más profunda y empática, esencial en contextos médicos o psicológicos.</p>
+<div class="bg-teal-50 p-4 rounded-lg mb-4">
+<p class="text-sm text-teal-800 font-medium"><span class="font-bold">Beneficio Emocional:</span> La presencia visual genera un vínculo humano que reduce la sensación de aislamiento.</p>
+</div>
+</div>
+<div class="bg-[#f6f3ef] rounded-xl p-6">
+<h4 class="font-bold text-gray-800 mb-4 border-b border-gray-200 pb-2">Tarifas por Minuto</h4>
+<div class="space-y-3">
+<div class="flex justify-between items-center">
+<span class="text-gray-600">Español</span>
+<span class="font-bold text-xl text-teal-600">$1.99 <span class="text-xs text-gray-500 font-normal">/min</span></span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-gray-600">Otros Idiomas</span>
+<span class="font-bold text-xl text-teal-600">$2.65 <span class="text-xs text-gray-500 font-normal">/min</span></span>
+</div>
+<div class="flex justify-between items-center pt-2 border-t border-gray-200">
+<span class="text-gray-600">ASL (Lengua de Señas)</span>
+<span class="font-bold text-xl text-teal-600">$3.89 <span class="text-xs text-gray-500 font-normal">/min</span></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Tab Content: On-Site -->
+<div class="tab-content" id="tab-onsite" style="display: none;">
+<div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
+<div class="grid md:grid-cols-2 gap-8 items-center mb-8">
+<div>
+<h3 class="text-2xl font-bold text-gray-900 mb-3 flex items-center"><span class="text-teal-500 mr-2">👥</span> Interpretación En Persona (On-Site)</h3>
+<p class="text-gray-600 mb-4">El intérprete se desplaza físicamente al lugar requerido. Fundamental para juicios complejos, conferencias extensas o situaciones altamente delicadas.</p>
+<div class="bg-teal-50 p-4 rounded-lg mb-4">
+<p class="text-sm text-teal-800 font-medium"><span class="font-bold">Beneficio Emocional:</span> Acompañamiento físico que brinda máxima seguridad y soporte en momentos críticos.</p>
+</div>
+</div>
+<div class="bg-[#f6f3ef] rounded-xl p-6 relative">
+<div class="absolute -top-3 -right-3 bg-rose-400 text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm">Mínimo 2 horas</div>
+<h4 class="font-bold text-gray-800 mb-4 border-b border-gray-200 pb-2">Tarifas por Hora</h4>
+<div class="space-y-3">
+<div class="flex justify-between items-center">
+<span class="text-gray-600">Español</span>
+<span class="font-bold text-xl text-teal-600">$88 <span class="text-xs text-gray-500 font-normal">/hr</span></span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-gray-600">Otros Idiomas</span>
+<span class="font-bold text-xl text-teal-600">$118 <span class="text-xs text-gray-500 font-normal">/hr</span></span>
+</div>
+<div class="flex justify-between items-center pt-2 border-t border-gray-200">
+<span class="text-gray-600">ASL (Lengua de Señas)</span>
+<span class="font-bold text-xl text-teal-600">$150 <span class="text-xs text-gray-500 font-normal">/hr</span></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Important Info Footer -->
+<div class="mt-8 bg-white border border-gray-200 rounded-xl p-6 text-sm">
+<h4 class="font-bold text-gray-800 mb-3 flex items-center"><span class="text-amber-500 mr-2">⚠️</span> Información Comercial Importante</h4>
+<div class="grid md:grid-cols-3 gap-4 text-gray-600">
+<div>
+<p class="font-bold text-gray-700">Solicitudes Urgentes</p>
+<p class="">Servicios solicitados con menos de 24 hs de anticipación pueden estar sujetos a un cargo adicional (Rush Fee).</p>
+</div>
+<div>
+<p class="font-bold text-gray-700">Cancelaciones Tardías</p>
+<p class="">Se aplica la tarifa completa si la cancelación se realiza fuera de las políticas establecidas.</p>
+</div>
+<div>
+<p class="font-bold text-gray-700">Gastos de Viaje</p>
+<p class="">Para servicios presenciales, pueden aplicar cargos por millaje según la ubicación.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Modalidades Section -->
+<!-- BEGIN: Specializations (Accordion) -->
+<section class="py-16 bg-white">
+<div class="container mx-auto px-4 max-w-4xl">
+<div class="text-center mb-10">
+<h2 class="text-3xl font-bold text-gray-900 mb-4">Áreas de <span class="text-teal-500">Especialización</span></h2>
+<p class="text-gray-600">Nuestros intérpretes están capacitados en terminología específica para diversos sectores.</p>
+</div>
+<div class="space-y-4">
+<!-- Accordion Item 1 -->
+<div class="border border-gray-200 rounded-xl overflow-hidden bg-[#fcf9f5]">
+<button class="accordion-btn w-full px-6 py-4 text-left flex justify-between items-center font-bold text-gray-800 hover:bg-teal-50 transition-colors active" onclick="toggleAccordion('acc1')">
+<span class="flex items-center"><span class="text-xl mr-3">🏥</span> Médica y Clínica</span>
+<svg class="w-5 h-5 transition-transform duration-300 accordion-icon text-teal-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+<div class="accordion-content bg-white" id="acc1" style="max-height: 73px;">
+<div class="px-6 py-4 text-gray-600 border-t border-gray-100 text-sm">
+              Hospitales, clínicas, consultorios psicológicos y telemedicina. Aseguramos que los pacientes comprendan sus diagnósticos y tratamientos con precisión y empatía, respetando las normativas HIPAA.
+            </div>
+</div>
+</div>
+<!-- Accordion Item 2 -->
+<div class="border border-gray-200 rounded-xl overflow-hidden bg-[#fcf9f5]">
+<button class="accordion-btn w-full px-6 py-4 text-left flex justify-between items-center font-bold text-gray-800 hover:bg-teal-50 transition-colors active" onclick="toggleAccordion('acc2')">
+<span class="flex items-center"><span class="text-xl mr-3">⚖️</span> Legal y Jurídica</span>
+<svg class="w-5 h-5 transition-transform duration-300 accordion-icon text-teal-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+<div class="accordion-content bg-white" id="acc2" style="max-height: 73px;">
+<div class="px-6 py-4 text-gray-600 border-t border-gray-100 text-sm">
+              Deposiciones, audiencias en cortes, reuniones con abogados de inmigración y firmas de contratos. Fidelidad absoluta al mensaje legal.
+            </div>
+</div>
+</div>
+<!-- Accordion Item 3 -->
+<div class="border border-gray-200 rounded-xl overflow-hidden bg-[#fcf9f5]">
+<button class="accordion-btn w-full px-6 py-4 text-left flex justify-between items-center font-bold text-gray-800 hover:bg-teal-50 transition-colors active" onclick="toggleAccordion('acc3')">
+<span class="flex items-center"><span class="text-xl mr-3">🏢</span> Corporativa y Empresarial</span>
+<svg class="w-5 h-5 transition-transform duration-300 accordion-icon text-teal-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+<div class="accordion-content bg-white" id="acc3" style="max-height: 53px;">
+<div class="px-6 py-4 text-gray-600 border-t border-gray-100 text-sm">
+              Reuniones de negocios, negociaciones internacionales, juntas directivas y presentaciones de ventas.
+            </div>
+</div>
+</div>
+<!-- Accordion Item 4 -->
+<div class="border border-gray-200 rounded-xl overflow-hidden bg-[#fcf9f5]">
+<button class="accordion-btn w-full px-6 py-4 text-left flex justify-between items-center font-bold text-gray-800 hover:bg-teal-50 transition-colors active" onclick="toggleAccordion('acc4')">
+<span class="flex items-center"><span class="text-xl mr-3">🎓</span> Educativa</span>
+<svg class="w-5 h-5 transition-transform duration-300 accordion-icon text-teal-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+<div class="accordion-content bg-white" id="acc4" style="max-height: 53px;">
+<div class="px-6 py-4 text-gray-600 border-t border-gray-100 text-sm">
+              Reuniones escolares (IEP), conferencias de padres y maestros, y evaluaciones académicas.
+            </div>
+</div>
+</div>
+<!-- More Accordion Items (Grouped for brevity in UI, but present in content) -->
+<div class="border border-gray-200 rounded-xl overflow-hidden bg-[#fcf9f5]">
+<button class="accordion-btn w-full px-6 py-4 text-left flex justify-between items-center font-bold text-gray-800 hover:bg-teal-50 transition-colors active" onclick="toggleAccordion('acc5')">
+<span class="flex items-center"><span class="text-xl mr-3">💼</span> Financiera, Laboral y Gubernamental</span>
+<svg class="w-5 h-5 transition-transform duration-300 accordion-icon text-teal-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+<div class="accordion-content bg-white" id="acc5" style="max-height: 129px;">
+<div class="px-6 py-4 text-gray-600 border-t border-gray-100 text-sm space-y-2">
+<p class=""><strong>Financiera y Seguros:</strong> Asesoría de inversiones, reclamos de seguros y gestiones bancarias.</p>
+<p class=""><strong>Gubernamental:</strong> Trámites en agencias públicas (servicios sociales, DMV) y entrevistas oficiales.</p>
+<p class=""><strong>Laboral y Recursos Humanos:</strong> Entrevistas de trabajo, capacitaciones de seguridad y resolución de conflictos laborales.</p>
+</div>
+</div>
+</div>
+<div class="border border-gray-200 rounded-xl overflow-hidden bg-[#fcf9f5]">
+<button class="accordion-btn w-full px-6 py-4 text-left flex justify-between items-center font-bold text-gray-800 hover:bg-teal-50 transition-colors active" onclick="toggleAccordion('acc6')">
+<span class="flex items-center"><span class="text-xl mr-3">🌐</span> Tecnología, Comunidad y Conferencias</span>
+<svg class="w-5 h-5 transition-transform duration-300 accordion-icon text-teal-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+<div class="accordion-content bg-white" id="acc6" style="max-height: 109px;">
+<div class="px-6 py-4 text-gray-600 border-t border-gray-100 text-sm space-y-2">
+<p class=""><strong>Tecnología y Soporte IT:</strong> Asistencia técnica a usuarios, implementación de software y capacitaciones tecnológicas.</p>
+<p class=""><strong>Servicios Comunitarios y ONGs:</strong> Entrevistas de asilo, asistencia a refugiados y programas de integración social.</p>
+<p class=""><strong>Conferencias y Eventos:</strong> Interpretación simultánea para congresos, seminarios web y eventos masivos.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Specializations -->
+<!-- BEGIN: Diferenciales -->
+<section class="py-16 bg-[#f6f3ef]">
+<div class="container mx-auto px-4 max-w-6xl">
+<div class="text-center mb-12">
+<h2 class="text-3xl font-bold text-gray-900 mb-4">Diferenciales <span class="text-teal-500">Competitivos</span></h2>
+<p class="text-gray-600">Por qué elegir Tu Mejor Versión Online para tus necesidades de interpretación.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 text-center">
+<div class="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">🎓</div>
+<h3 class="font-bold text-gray-800 mb-2">Profesionales Altamente Preparados</h3>
+<p class="text-sm text-gray-600">Intérpretes certificados con conocimiento profundo de terminología técnica en múltiples sectores.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 text-center">
+<div class="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">🧩</div>
+<h3 class="font-bold text-gray-800 mb-2">Enfoque Humano y Psicológico</h3>
+<p class="text-sm text-gray-600">Entrenamiento en sensibilidad y manejo de estrés para desescalar tensiones en situaciones críticas.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 text-center">
+<div class="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">⏱️</div>
+<h3 class="font-bold text-gray-800 mb-2">Flexibilidad y Costo Justo</h3>
+<p class="text-sm text-gray-600">Soluciones adaptables OPI, VRI o presenciales con estructuras de precios transparentes.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 text-center md:col-start-1 md:col-span-1 lg:col-start-2 lg:col-span-1">
+<div class="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">🔒</div>
+<h3 class="font-bold text-gray-800 mb-2">Confidencialidad Absoluta</h3>
+<p class="text-sm text-gray-600">Estricto cumplimiento de normativas de privacidad (como HIPAA) para proteger toda la información compartida.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 text-center md:col-span-1">
+<div class="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">🌍</div>
+<h3 class="font-bold text-gray-800 mb-2">Sensibilidad Cultural</h3>
+<p class="text-sm text-gray-600">Nuestros intérpretes actúan como mediadores culturales para asegurar que el mensaje resuene correctamente.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Diferenciales -->
+<!-- BEGIN: Formulario de Cotización Ampliado -->
+<section class="py-16 bg-white">
+<div class="container mx-auto px-4 max-w-3xl">
+<div class="text-center mb-10">
+<h2 class="text-3xl font-bold text-gray-900 mb-4">Solicitá tu <span class="text-teal-500">Intérprete</span></h2>
+<p class="text-gray-600">Completá el formulario para recibir una cotización detallada según tus necesidades específicas.</p>
+</div>
+<div class="bg-[#fcf9f5] p-8 rounded-2xl shadow-sm border border-gray-100">
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1">Nombre o Empresa *</label>
+<input class="w-full rounded-lg border-gray-300 shadow-sm focus:border-teal-500 focus:ring-teal-500 sm:text-sm bg-white border p-3" placeholder="Tu nombre completo o razón social" type="text">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1">Email *</label>
+<input class="w-full rounded-lg border-gray-300 shadow-sm focus:border-teal-500 focus:ring-teal-500 sm:text-sm bg-white border p-3" placeholder="tucorreo@email.com" type="email">
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1">Teléfono / WhatsApp *</label>
+<input class="w-full rounded-lg border-gray-300 shadow-sm focus:border-teal-500 focus:ring-teal-500 sm:text-sm bg-white border p-3" placeholder="+1 (555) 000-0000" type="tel">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1">Fecha y Duración Estimada</label>
+<input class="w-full rounded-lg border-gray-300 shadow-sm focus:border-teal-500 focus:ring-teal-500 sm:text-sm bg-white border p-3" placeholder="Ej: 15 de Octubre, 2 horas" type="text">
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1">Modalidad Requerida *</label>
+<select class="w-full rounded-lg border-gray-300 shadow-sm focus:border-teal-500 focus:ring-teal-500 sm:text-sm bg-white border p-3">
+<option value="">Seleccionar modalidad</option>
+<option value="opi">Telefónica (OPI)</option>
+<option value="vri">Por Video (VRI)</option>
+<option value="onsite">En Persona (On-Site)</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1">Especialidad *</label>
+<select class="w-full rounded-lg border-gray-300 shadow-sm focus:border-teal-500 focus:ring-teal-500 sm:text-sm bg-white border p-3">
+<option value="">Seleccionar especialidad</option>
+<option value="medica">Médica y Clínica</option>
+<option value="legal">Legal y Jurídica</option>
+<option value="corporativa">Corporativa y Empresarial</option>
+<option value="educativa">Educativa</option>
+<option value="financiera">Financiera y Seguros</option>
+<option value="gubernamental">Gubernamental</option>
+<option value="laboral">Laboral y Recursos Humanos</option>
+<option value="comunidad">Servicios Comunitarios y ONGs</option>
+<option value="tech">Tecnología y Soporte IT</option>
+<option value="conferencias">Conferencias y Eventos</option>
+<option value="otro">Otra</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1">Objetivos y Contexto</label>
+<textarea class="w-full rounded-lg border-gray-300 shadow-sm focus:border-teal-500 focus:ring-teal-500 sm:text-sm bg-white border p-3" placeholder="Por favor, contanos brevemente sobre la situación, los idiomas involucrados y cualquier detalle importante que debamos saber..." rows="4"></textarea>
+</div>
+<button class="w-full bg-teal-500 hover:bg-teal-600 text-white py-4 rounded-lg font-bold text-lg transition-colors shadow-md" type="button">
+            Enviar Solicitud
+          </button>
+</form>
+</div>
+</div>
+</section>
+<!-- END: Formulario -->
+<!-- BEGIN: Footer -->
+<footer class="bg-[#328291] text-white pt-12 pb-6">
+<div class="container mx-auto px-4 max-w-6xl">
+<div class="flex flex-col md:flex-row justify-between items-center mb-8">
+<div class="mb-6 md:mb-0">
+<img alt="Tu Mejor Versión Online" class="h-12 w-auto filter brightness-0 invert" src="https://lh3.googleusercontent.com/aida/AP1WRLvnnDy2IABm4IFrmqJXyJ8hAwtEOjpvxyKIXUkoUOf0YZIDkERJmpN4qJtx6hifrCQPch_Rm5UwI5bFjxB9LYOGsRyVfpFX_uop3IXp2UmJnOmSl7s-IxWwrmY0p8BVmvebrDCn6u5D3T0qoPi_0MpOQeOa8-8z__2BbFJo1TZT9eqsbNfdpxmcrk09O56nSICEEisRyaKHXCEMD26N4Ku7PfiYg2y1mCiBQWXMvbeFNqkGm2CbMJlkIgtg">
+</div>
+
+<div>
+<button class="bg-white text-teal-700 px-4 py-2 rounded-lg text-sm font-bold shadow-sm hover:bg-gray-50 flex items-center">
+            Realizar consulta <span class="ml-2 text-green-500">✆</span>
+</button>
+</div>
+</div>
+</div>
+<div class="bg-[#26616c] text-teal-100 py-6 mt-8">
+<div class="container mx-auto px-4 max-w-6xl flex flex-col md:flex-row justify-between items-center text-xs">
+<div class="mb-4 md:mb-0">
+<img alt="Logo Footer" class="h-10 w-auto opacity-50 mx-auto md:mx-0" src="https://lh3.googleusercontent.com/aida/AP1WRLvnnDy2IABm4IFrmqJXyJ8hAwtEOjpvxyKIXUkoUOf0YZIDkERJmpN4qJtx6hifrCQPch_Rm5UwI5bFjxB9LYOGsRyVfpFX_uop3IXp2UmJnOmSl7s-IxWwrmY0p8BVmvebrDCn6u5D3T0qoPi_0MpOQeOa8-8z__2BbFJo1TZT9eqsbNfdpxmcrk09O56nSICEEisRyaKHXCEMD26N4Ku7PfiYg2y1mCiBQWXMvbeFNqkGm2CbMJlkIgtg">
+</div>
+<div class="text-center md:text-left mb-4 md:mb-0">
+<a class="hover:text-white block mb-2" href="#">Términos y condiciones ›</a>
+<p class="">By Growthing Marketing</p>
+<p class="">© 2025 Tu Mejor Versión Online, todos los derechos reservados</p>
+</div>
+<div class="flex space-x-4 opacity-75">
+<!-- Social Icons Placeholders -->
+<span class="w-6 h-6 bg-teal-400 rounded-full inline-block"></span>
+<span class="w-6 h-6 bg-teal-400 rounded-full inline-block"></span>
+<span class="w-6 h-6 bg-teal-400 rounded-full inline-block"></span>
+<span class="w-6 h-6 bg-teal-400 rounded-full inline-block"></span>
+</div>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+<!-- WhatsApp Floating Button -->
+<a class="fixed bottom-6 right-6 bg-green-500 text-white p-3 rounded-full shadow-lg hover:bg-green-600 transition-colors z-50 flex items-center justify-center" href="#">
+<span class="text-2xl leading-none">✆</span>
+</a>
+
+
+
+
+</body></html>
